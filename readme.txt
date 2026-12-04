@@ -4,7 +4,7 @@ Tags:              taxonomy, term, metadata, image, images
 Requires PHP:      7.4
 Requires at least: 6.4
 Tested up to:      7.2
-Stable tag:        2.2.0
+Stable tag:        2.2.1
 License:           GPLv2 or later
 License URI:       http://www.gnu.org/licenses/gpl-2.0.html
 Donate link:       https://ko-fi.com/jjj
@@ -100,6 +100,9 @@ add_filter( 'wp_term_image_allowed_taxonomies', function( $taxonomies ) {
 https://github.com/stuttter/wp-term-images/wiki
 
 == Changelog ==
+
+= [2.2.1] - 2026-12-04 =
+* Declare compatibility with WordPress 7.2.
 
 = [2.2.0] - 2026-09-16 =
 * Expose image attachment IDs through term metadata in the WordPress REST API
